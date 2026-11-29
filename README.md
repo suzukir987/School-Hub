@@ -91,6 +91,8 @@ School Hub 4.71.0 adds Barber Empire v0.1.1. Automatic haircuts, customer orders
 
 School Hub 4.72.0 updates BlockSpin to v0.2.4: work-cycle completion and task cleanup, independent banking, pickup exclusions, Assisted movement default and native right-mouse camera control while the menu is expanded. All 61 other game factories, 172 routes, shared interface and translations are preserved.
 
+School Hub 4.73.0 adds Drag Drive Simulator v0.1.11: driving, package delivery, office questions and printing, barista helpers, vehicle controls and the shared ten-language interface. Driving and delivery choose the driver seat; walking phases release seating. All 62 previous factories and 172 previous routes are preserved.
+
 Run the hub using the existing command:
 
 ```lua
