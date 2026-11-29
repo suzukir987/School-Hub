@@ -87,6 +87,8 @@ School Hub 4.69.0 adds +1 Jutsu Evolution. Training, stage progression across re
 
 School Hub 4.70.0 adds Attack on Titan Revolution. Titan farming, independent attacks, mission retries, blade replacement and refill-and-return controls are organized into five standard sections. The game cursor, ten interface languages, shared themes, saved passive preferences, Insert, Pause and Stop are retained. Gameplay activities start disabled.
 
+School Hub 4.71.0 adds Barber Empire v0.1.1. Automatic haircuts, customer orders, ClipTok, salon development, tool buying and equipment, staff, collection and rewards. Nine sections, ten interface languages, teleport movement, spending controls and the standard game cursor. All 61 existing games and 171 prior routes are preserved.
+
 Run the hub using the existing command:
 
 ```lua
