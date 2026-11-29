@@ -89,6 +89,8 @@ School Hub 4.70.0 adds Attack on Titan Revolution. Titan farming, independent at
 
 School Hub 4.71.0 adds Barber Empire v0.1.1. Automatic haircuts, customer orders, ClipTok, salon development, tool buying and equipment, staff, collection and rewards. Nine sections, ten interface languages, teleport movement, spending controls and the standard game cursor. All 61 existing games and 171 prior routes are preserved.
 
+School Hub 4.72.0 updates BlockSpin to v0.2.4: work-cycle completion and task cleanup, independent banking, pickup exclusions, Assisted movement default and native right-mouse camera control while the menu is expanded. All 61 other game factories, 172 routes, shared interface and translations are preserved.
+
 Run the hub using the existing command:
 
 ```lua
