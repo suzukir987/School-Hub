@@ -101,6 +101,8 @@ School Hub 4.75.0 adds Steal an Anime Pack v0.1.0: coordinated pack farming, own
 
 School Hub 4.75.1 updates Run a Christmas Tree Lot to v0.1.3: recognizes the Co-op place at startup and retains the existing lot-ownership checks. All other 64 gameplay factories, including Steal an Anime Pack, and all 177 prior routes are preserved.
 
+School Hub 4.75.2 updates Steal an Anime Pack v0.1.1 translations: 79 corrected rows, clearer Russian game terminology, context fixes across all ten languages, and original game/School Hub names. Gameplay, all 64 other factories, all 178 routes and the shared design are preserved.
+
 Run the hub using the existing command:
 
 ```lua
