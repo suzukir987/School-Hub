@@ -93,6 +93,8 @@ School Hub 4.72.0 updates BlockSpin to v0.2.4: work-cycle completion and task cl
 
 School Hub 4.73.0 adds Drag Drive Simulator v0.1.11: driving, package delivery, office questions and printing, barista helpers, vehicle controls and the shared ten-language interface. Driving and delivery choose the driver seat; walking phases release seating. All 62 previous factories and 172 previous routes are preserved.
 
+School Hub 4.74.0 adds Half Punch v0.1.0: automatic fighting, Teleport + lock as the default farm movement, target selection, combat and recovery controls, player/bot overlays and session goals. Includes the shared ten-language interface and original game cursor. All 63 previous factories and 173 previous routes are preserved.
+
 Run the hub using the existing command:
 
 ```lua
