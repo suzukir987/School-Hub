@@ -97,6 +97,8 @@ School Hub 4.74.0 adds Half Punch v0.1.0: automatic fighting, Teleport + lock as
 
 School Hub 4.74.1 updates Tap Simulator REBORN to v0.1.2: recovers obsolete hatch requests while retaining their possible cost, filters unavailable and expired eggs, and keeps tapping active while another result is pending. The other 63 gameplay factories and all 174 routes are preserved.
 
+School Hub 4.75.0 adds Steal an Anime Pack v0.1.0: coordinated pack farming, owned-plot placement and opening, training x2-x5 and combo, native upgrades, auto index for normal and mutated units, rewards, dungeons and overlays. Tween follows native running speed. Includes all ten interface languages. All 64 previous factories and 174 previous routes are preserved.
+
 Run the hub using the existing command:
 
 ```lua
