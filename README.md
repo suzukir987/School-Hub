@@ -99,6 +99,8 @@ School Hub 4.74.1 updates Tap Simulator REBORN to v0.1.2: recovers obsolete hatc
 
 School Hub 4.75.0 adds Steal an Anime Pack v0.1.0: coordinated pack farming, owned-plot placement and opening, training x2-x5 and combo, native upgrades, auto index for normal and mutated units, rewards, dungeons and overlays. Tween follows native running speed. Includes all ten interface languages. All 64 previous factories and 174 previous routes are preserved.
 
+School Hub 4.75.1 updates Run a Christmas Tree Lot to v0.1.3: recognizes the Co-op place at startup and retains the existing lot-ownership checks. All other 64 gameplay factories, including Steal an Anime Pack, and all 177 prior routes are preserved.
+
 Run the hub using the existing command:
 
 ```lua
