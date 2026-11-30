@@ -103,6 +103,8 @@ School Hub 4.75.1 updates Run a Christmas Tree Lot to v0.1.3: recognizes the Co-
 
 School Hub 4.75.2 updates Steal an Anime Pack v0.1.1 translations: 79 corrected rows, clearer Russian game terminology, context fixes across all ten languages, and original game/School Hub names. Gameplay, all 64 other factories, all 178 routes and the shared design are preserved.
 
+School Hub 4.76.0 adds Snipe For Animals v0.1.3: animal farming and placement, best-team equipment, filters, range training and x2 prompts, cash gun/dummy/pen upgrades, index and free rewards, and cursor/camera handling. Includes 13 sections, 64 controls and 10 languages with 44 translation rows corrected. All 65 previous games, 178 previous routes and the shared design are preserved.
+
 Run the hub using the existing command:
 
 ```lua
