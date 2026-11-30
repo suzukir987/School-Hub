@@ -95,6 +95,8 @@ School Hub 4.73.0 adds Drag Drive Simulator v0.1.11: driving, package delivery, 
 
 School Hub 4.74.0 adds Half Punch v0.1.0: automatic fighting, Teleport + lock as the default farm movement, target selection, combat and recovery controls, player/bot overlays and session goals. Includes the shared ten-language interface and original game cursor. All 63 previous factories and 173 previous routes are preserved.
 
+School Hub 4.74.1 updates Tap Simulator REBORN to v0.1.2: recovers obsolete hatch requests while retaining their possible cost, filters unavailable and expired eggs, and keeps tapping active while another result is pending. The other 63 gameplay factories and all 174 routes are preserved.
+
 Run the hub using the existing command:
 
 ```lua
