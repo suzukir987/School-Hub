@@ -109,6 +109,8 @@ School Hub 4.76.1 updates Power Lifters to 0.4.5 for the 500KG update: current S
 
 School Hub 4.77.0 adds Shoot Arrows For Animals 0.1.2: normal bow shots, animal placement and best teams, protected duplicate selling, cash bows, training through your own bench slot, plot upgrades and eligible free rewards. All 66 previous games and 179 prior routes are preserved. The hub now supports 67 games and 180 routes.
 
+School Hub 4.77.1 updates Shoot Arrows For Animals to 0.1.3 with a full contextual translation review in all ten interface languages. Bow draw, shots, plots, training, rewards, markers and status messages now use consistent game terms. All 66 other games and all 180 routes are preserved.
+
 Run the hub using the existing command:
 
 ```lua
