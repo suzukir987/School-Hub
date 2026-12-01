@@ -105,6 +105,8 @@ School Hub 4.75.2 updates Steal an Anime Pack v0.1.1 translations: 79 corrected 
 
 School Hub 4.76.0 adds Snipe For Animals v0.1.3: animal farming and placement, best-team equipment, filters, range training and x2 prompts, cash gun/dummy/pen upgrades, index and free rewards, and cursor/camera handling. Includes 13 sections, 64 controls and 10 languages with 44 translation rows corrected. All 65 previous games, 178 previous routes and the shared design are preserved.
 
+School Hub 4.76.1 updates Power Lifters to 0.4.5 for the 500KG update: current Sled Push stamina controls, full Singularity weight planning, correct bar upgrade progression with club bars and same-tier bar capacity selection. All 65 other games and all 179 routes are preserved.
+
 Run the hub using the existing command:
 
 ```lua
