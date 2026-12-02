@@ -113,6 +113,8 @@ School Hub 4.77.1 updates Shoot Arrows For Animals to 0.1.3 with a full contextu
 
 School Hub 4.78.0 adds Cheat During The Test 0.1.5: photo answers, paper fill, Suspicion-based risk mode, Pencil recovery, owned supplies and eligible rewards. All ten interface languages are included. All 67 previous games and 180 previous routes are preserved.
 
+School Hub 4.78.1 updates Drill to Earth's Core to 0.1.1: reduced interface work while minimized, immediate value refresh when reopening, and removal of a duplicate translation pass. Drill gameplay handlers, all 68 games and all 181 routes are preserved.
+
 Run the hub using the existing command:
 
 ```lua
