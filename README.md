@@ -111,6 +111,8 @@ School Hub 4.77.0 adds Shoot Arrows For Animals 0.1.2: normal bow shots, animal 
 
 School Hub 4.77.1 updates Shoot Arrows For Animals to 0.1.3 with a full contextual translation review in all ten interface languages. Bow draw, shots, plots, training, rewards, markers and status messages now use consistent game terms. All 66 other games and all 180 routes are preserved.
 
+School Hub 4.78.0 adds Cheat During The Test 0.1.5: photo answers, paper fill, Suspicion-based risk mode, Pencil recovery, owned supplies and eligible rewards. All ten interface languages are included. All 67 previous games and 180 previous routes are preserved.
+
 Run the hub using the existing command:
 
 ```lua
