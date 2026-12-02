@@ -119,6 +119,8 @@ School Hub 4.78.2 updates Cheat During The Test to 0.1.6: even in risky mode, au
 
 School Hub 4.79.0 adds Build A Boat For Treasure 0.1.3 with treasure farming, construction tools, catalog, shapes, images and block lettering, plus ten-language coverage. Drill to Earth's Core 0.1.2 reduces repeated open-menu work and batches dynamic controls while preserving gameplay. 69 games and 182 routes.
 
+School Hub 4.80.0 adds Steal with Spider Arms 0.1.6: egg farming, delivery through the lobby center, own-plot planting or egg-machine delivery, pet management, strength training, cash upgrades and rewards. The new interface is translated and checked in all 10 supported languages. 70 games and 183 routes.
+
 Run the hub using the existing command:
 
 ```lua
