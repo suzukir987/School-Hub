@@ -117,6 +117,8 @@ School Hub 4.78.1 updates Drill to Earth's Core to 0.1.1: reduced interface work
 
 School Hub 4.78.2 updates Cheat During The Test to 0.1.6: even in risky mode, automatic phone use waits when an active teacher is within 8 studs. Existing photo and answer completion, all 67 other games and all 181 routes are preserved.
 
+School Hub 4.79.0 adds Build A Boat For Treasure 0.1.3 with treasure farming, construction tools, catalog, shapes, images and block lettering, plus ten-language coverage. Drill to Earth's Core 0.1.2 reduces repeated open-menu work and batches dynamic controls while preserving gameplay. 69 games and 182 routes.
+
 Run the hub using the existing command:
 
 ```lua
