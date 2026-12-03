@@ -121,6 +121,8 @@ School Hub 4.79.0 adds Build A Boat For Treasure 0.1.3 with treasure farming, co
 
 School Hub 4.80.0 adds Steal with Spider Arms 0.1.6: egg farming, delivery through the lobby center, own-plot planting or egg-machine delivery, pet management, strength training, cash upgrades and rewards. The new interface is translated and checked in all 10 supported languages. 70 games and 183 routes.
 
+School Hub 4.80.1 updates the shared interface: hidden sidebar scrollbar, a reliable selected-tab indicator while scrolling, primary-button glow on touch, and cleanup of pressed states when the window loses focus. All 70 game integrations and 183 routes are preserved.
+
 Run the hub using the existing command:
 
 ```lua
