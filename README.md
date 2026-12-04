@@ -1,6 +1,6 @@
 # School Hub
 
-School Hub supports 52 games, including 99 Nights in the Forest, One Tap, Volley Bomb, Summon a Pet Army, BlockSpin, Scare Your Favorite Streamer, CRAZY 8 Ball, Flat the Mountain, Blade Ball, Jump for Cases, Run a Christmas Tree Lot, Harpoon a Fish, Net a Fish, Voxel Wars, Ant Evolution and +1 Sukuna Evolution, with one shared Auth, Loading and Hub design. Appearance and language preferences carry across games; gameplay settings stay specific to each game.
+School Hub supports 71 games, including Throw An Egg Into Space, 99 Nights in the Forest, One Tap, Volley Bomb, Summon a Pet Army, BlockSpin, Scare Your Favorite Streamer, CRAZY 8 Ball, Flat the Mountain, Blade Ball, Jump for Cases, Run a Christmas Tree Lot, Harpoon a Fish, Net a Fish, Voxel Wars, Ant Evolution and +1 Sukuna Evolution, with one shared Auth, Loading and Hub design. Appearance and language preferences carry across games; gameplay settings stay specific to each game.
 
 Power Lifters 0.4.0 adds Sled Push automation, timed stamina recovery, sprinting and maximum liftable weight selection. It also updates the Bars/Sled icons, keeps the hub visible during the event and removes expired Halloween quest claims. The latest in-game retest is pending.
 
@@ -122,6 +122,8 @@ School Hub 4.79.0 adds Build A Boat For Treasure 0.1.3 with treasure farming, co
 School Hub 4.80.0 adds Steal with Spider Arms 0.1.6: egg farming, delivery through the lobby center, own-plot planting or egg-machine delivery, pet management, strength training, cash upgrades and rewards. The new interface is translated and checked in all 10 supported languages. 70 games and 183 routes.
 
 School Hub 4.80.1 updates the shared interface: hidden sidebar scrollbar, a reliable selected-tab indicator while scrolling, primary-button glow on touch, and cleanup of pressed states when the window loses focus. All 70 game integrations and 183 routes are preserved.
+
+School Hub 4.81.0 adds Throw An Egg Into Space 0.1.0: a teleport-based training and throwing cycle, perfect-meter throws, training x2 pop-ups and flight x2 Luck gifts, ready egg hatching, best pets, protected surplus sales, cash upgrades, better trails, Auto Index and earned rewards. All 18 activities and seven sections use the shared interface with ten languages. The other 70 integrations and their 183 place routes are preserved.
 
 Run the hub using the existing command:
 
