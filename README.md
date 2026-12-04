@@ -1,6 +1,6 @@
 # School Hub
 
-School Hub supports 71 games, including Throw An Egg Into Space, 99 Nights in the Forest, One Tap, Volley Bomb, Summon a Pet Army, BlockSpin, Scare Your Favorite Streamer, CRAZY 8 Ball, Flat the Mountain, Blade Ball, Jump for Cases, Run a Christmas Tree Lot, Harpoon a Fish, Net a Fish, Voxel Wars, Ant Evolution and +1 Sukuna Evolution, with one shared Auth, Loading and Hub design. Appearance and language preferences carry across games; gameplay settings stay specific to each game.
+School Hub supports 72 games, including Build Outdoor Houses, Throw An Egg Into Space, 99 Nights in the Forest, One Tap, Volley Bomb, Summon a Pet Army, BlockSpin, Scare Your Favorite Streamer, CRAZY 8 Ball, Flat the Mountain, Blade Ball, Jump for Cases, Run a Christmas Tree Lot, Harpoon a Fish, Net a Fish, Voxel Wars, Ant Evolution and +1 Sukuna Evolution, with one shared Auth, Loading and Hub design. Appearance and language preferences carry across games; gameplay settings stay specific to each game.
 
 Power Lifters 0.4.0 adds Sled Push automation, timed stamina recovery, sprinting and maximum liftable weight selection. It also updates the Bars/Sled icons, keeps the hub visible during the event and removes expired Halloween quest claims. The latest in-game retest is pending.
 
@@ -124,6 +124,8 @@ School Hub 4.80.0 adds Steal with Spider Arms 0.1.6: egg farming, delivery throu
 School Hub 4.80.1 updates the shared interface: hidden sidebar scrollbar, a reliable selected-tab indicator while scrolling, primary-button glow on touch, and cleanup of pressed states when the window loses focus. All 70 game integrations and 183 routes are preserved.
 
 School Hub 4.81.0 adds Throw An Egg Into Space 0.1.0: a teleport-based training and throwing cycle, perfect-meter throws, training x2 pop-ups and flight x2 Luck gifts, ready egg hatching, best pets, protected surplus sales, cash upgrades, better trails, Auto Index and earned rewards. All 18 activities and seven sections use the shared interface with ten languages. The other 70 integrations and their 183 place routes are preserved.
+
+School Hub 4.82.0 adds Build Outdoor Houses 0.1.15: unified construction Auto Farm, direct teleport for objectives and materials, automatic digging, chopping, placement, plastering and painting, cash upgrades, classes and earned rewards. Lobby and Game have separate controls with ten languages. The other 71 integrations and their 184 place routes are preserved.
 
 Run the hub using the existing command:
 
