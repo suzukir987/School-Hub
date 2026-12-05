@@ -127,6 +127,8 @@ School Hub 4.81.0 adds Throw An Egg Into Space 0.1.0: a teleport-based training 
 
 School Hub 4.82.0 adds Build Outdoor Houses 0.1.15: unified construction Auto Farm, direct teleport for objectives and materials, automatic digging, chopping, placement, plastering and painting, cash upgrades, classes and earned rewards. Lobby and Game have separate controls with ten languages. The other 71 integrations and their 184 place routes are preserved.
 
+School Hub 4.82.1 fixes Silent aim in Deagle Arena 0.1.3 for the current native module layout, with compatibility for the earlier layout. The update preserves the shared interface, ten languages, all 72 integrations and all 185 place routes.
+
 Run the hub using the existing command:
 
 ```lua
