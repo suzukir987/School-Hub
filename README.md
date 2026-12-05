@@ -133,6 +133,8 @@ School Hub 4.83.0 adds Ragdoll Soccer 0.1.1 across all three places. Attack, goa
 
 School Hub 4.83.1 fixes Build Outdoor Houses startup after key verification in both Lobby and Game. The registered window now matches the existing interface. The expanded menu yields to native right-button camera rotation and restores its free cursor after release. All 72 other gameplay factories, all 188 place routes and the shared design are preserved.
 
+School Hub 4.84.0 adds Rideout Gang 0.1.0: riding controls, automatic routes, jobs, deliveries, police escape, travel and local profiles. The shared interface supports all ten languages, with stable session statuses and timed notifications. All 73 prior game integrations and 188 prior routes are preserved; 74 games and 189 place routes are now supported.
+
 Run the hub using the existing command:
 
 ```lua
