@@ -131,6 +131,8 @@ School Hub 4.82.1 fixes Silent aim in Deagle Arena 0.1.3 for the current native 
 
 School Hub 4.83.0 adds Ragdoll Soccer 0.1.1 across all three places. Attack, goalkeeping, ball control and movement use the shared School Hub interface with all ten languages. The release preserves all 72 prior game integrations and 185 prior routes; 73 games and 188 place routes are now supported.
 
+School Hub 4.83.1 fixes Build Outdoor Houses startup after key verification in both Lobby and Game. The registered window now matches the existing interface. All 73 gameplay factories, all 188 place routes and the shared design are preserved.
+
 Run the hub using the existing command:
 
 ```lua
