@@ -137,6 +137,8 @@ School Hub 4.84.0 adds Rideout Gang 0.1.0: riding controls, automatic routes, jo
 
 School Hub 4.85.0 adds Anime Adventures 0.1.1: smart farming, game modes and priorities, unit placement and upgrades, combat tools, summons, rewards, macros, shops and session tools. The shared interface supports all ten languages, with a native game cursor and right-mouse camera control. All 74 prior game integrations and 191 prior routes are preserved; 75 games and 197 place routes are now supported.
 
+School Hub 4.86.0 adds +1 Samurai Adventure 0.1.0: complete automatic farming, strength training and bonus popups, stages across all seven worlds, katanas and auras, pets and fusion, rebirths, races, tower battles, bosses, rewards and travel. All ten interface languages are supported, with the native game cursor and right-mouse camera control. All 75 prior game integrations and 197 prior routes are preserved; 76 games and 198 place routes are now supported.
+
 Run the hub using the existing command:
 
 ```lua
