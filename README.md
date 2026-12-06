@@ -139,6 +139,8 @@ School Hub 4.85.0 adds Anime Adventures 0.1.1: smart farming, game modes and pri
 
 School Hub 4.86.0 adds +1 Samurai Adventure 0.1.0: complete automatic farming, strength training and bonus popups, stages across all seven worlds, katanas and auras, pets and fusion, rebirths, races, tower battles, bosses, rewards and travel. All ten interface languages are supported, with the native game cursor and right-mouse camera control. All 75 prior game integrations and 197 prior routes are preserved; 76 games and 198 place routes are now supported.
 
+School Hub 4.87.0 adds Super Power Training Simulator 0.1.0: Auto Main Quest, five training stats, automatic training-area selection, ten NPC areas, weights, stat multipliers, equipment, crafting, daily and weekly tasks, collection rewards and teleport destinations. The shared interface has 13 pages, matching SVG icons and all ten languages. All 76 prior game integrations and 198 prior place routes are preserved; 77 games and 199 place routes are now supported.
+
 Run the hub using the existing command:
 
 ```lua
