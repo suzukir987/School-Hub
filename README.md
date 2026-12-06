@@ -1,8 +1,8 @@
 # School Hub
 
-School Hub supports 72 games, including Build Outdoor Houses, Throw An Egg Into Space, 99 Nights in the Forest, One Tap, Volley Bomb, Summon a Pet Army, BlockSpin, Scare Your Favorite Streamer, CRAZY 8 Ball, Flat the Mountain, Blade Ball, Jump for Cases, Run a Christmas Tree Lot, Harpoon a Fish, Net a Fish, Voxel Wars, Ant Evolution and +1 Sukuna Evolution, with one shared Auth, Loading and Hub design. Appearance and language preferences carry across games; gameplay settings stay specific to each game.
+School Hub supports 77 games, including Build Outdoor Houses, Throw An Egg Into Space, 99 Nights in the Forest, One Tap, Volley Bomb, Summon a Pet Army, BlockSpin, Scare Your Favorite Streamer, CRAZY 8 Ball, Flat the Mountain, Blade Ball, Jump for Cases, Run a Christmas Tree Lot, Harpoon a Fish, Net a Fish, Voxel Wars, Ant Evolution and +1 Sukuna Evolution, with one shared Auth, Loading and Hub design. Appearance and language preferences carry across games; gameplay settings stay specific to each game.
 
-Power Lifters 0.4.0 adds Sled Push automation, timed stamina recovery, sprinting and maximum liftable weight selection. It also updates the Bars/Sled icons, keeps the hub visible during the event and removes expired Halloween quest claims. The latest in-game retest is pending.
+Power Lifters 0.5.0 adds Auto Arm Wrestling with best-unlocked or selected NPC, automatic running to a free table and consecutive matches. It also improves Sled stamina recovery and performance, with all new controls and runtime statuses translated into ten languages. The NPC match loop was confirmed by the user in Wave.
 
 Net a Fish 0.1.0 adds net fishing controls, showcase cash collection with Teleport or Walk, next-net purchases, cash-upgrade and rebirth controls, earned rewards, index claims, best fish setup and owned pet equipment. Cash, income, catches, net tier and rebirths update with Auto Fish off and while paused. New Net feature descriptions currently use English fallback.
 
@@ -140,6 +140,8 @@ School Hub 4.85.0 adds Anime Adventures 0.1.1: smart farming, game modes and pri
 School Hub 4.86.0 adds +1 Samurai Adventure 0.1.0: complete automatic farming, strength training and bonus popups, stages across all seven worlds, katanas and auras, pets and fusion, rebirths, races, tower battles, bosses, rewards and travel. All ten interface languages are supported, with the native game cursor and right-mouse camera control. All 75 prior game integrations and 197 prior routes are preserved; 76 games and 198 place routes are now supported.
 
 School Hub 4.87.0 adds Super Power Training Simulator 0.1.0: Auto Main Quest, five training stats, automatic training-area selection, ten NPC areas, weights, stat multipliers, equipment, crafting, daily and weekly tasks, collection rewards and teleport destinations. The shared interface has 13 pages, matching SVG icons and all ten languages. All 76 prior game integrations and 198 prior place routes are preserved; 77 games and 199 place routes are now supported.
+
+School Hub 4.88.0 updates Power Lifters to 0.5.0: Auto Arm Wrestling with best-unlocked or selected NPC, automatic running to a free table, consecutive NPC matches, more reliable sled stamina recovery, reduced repeated scanning and UI work, and complete translations for the new controls and runtime statuses in all ten languages. All 77 games and 199 place routes are preserved.
 
 Run the hub using the existing command:
 
