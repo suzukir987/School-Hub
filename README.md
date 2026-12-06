@@ -135,6 +135,8 @@ School Hub 4.83.1 fixes Build Outdoor Houses startup after key verification in b
 
 School Hub 4.84.0 adds Rideout Gang 0.1.0: riding controls, automatic routes, jobs, deliveries, police escape, travel and local profiles. The shared interface supports all ten languages, with stable session statuses and timed notifications. All 73 prior game integrations and 188 prior routes are preserved; 74 games and 191 place routes are now supported.
 
+School Hub 4.85.0 adds Anime Adventures 0.1.1: smart farming, game modes and priorities, unit placement and upgrades, combat tools, summons, rewards, macros, shops and session tools. The shared interface supports all ten languages, with a native game cursor and right-mouse camera control. All 74 prior game integrations and 191 prior routes are preserved; 75 games and 197 place routes are now supported.
+
 Run the hub using the existing command:
 
 ```lua
