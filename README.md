@@ -1,6 +1,6 @@
 # School Hub
 
-School Hub supports 78 games, including Build Outdoor Houses, Throw An Egg Into Space, 99 Nights in the Forest, One Tap, Volley Bomb, Summon a Pet Army, BlockSpin, Scare Your Favorite Streamer, CRAZY 8 Ball, Flat the Mountain, Blade Ball, Jump for Cases, Run a Christmas Tree Lot, Harpoon a Fish, Net a Fish, Voxel Wars, Ant Evolution and +1 Sukuna Evolution, with one shared Auth, Loading and Hub design. Appearance and language preferences carry across games; gameplay settings stay specific to each game.
+School Hub supports 81 games, including Build Outdoor Houses, Throw An Egg Into Space, 99 Nights in the Forest, One Tap, Volley Bomb, Summon a Pet Army, BlockSpin, Scare Your Favorite Streamer, CRAZY 8 Ball, Flat the Mountain, Blade Ball, Jump for Cases, Run a Christmas Tree Lot, Harpoon a Fish, Net a Fish, Voxel Wars, Ant Evolution and +1 Sukuna Evolution, with one shared Auth, Loading and Hub design. Appearance and language preferences carry across games; gameplay settings stay specific to each game.
 
 Power Lifters 0.5.0 adds Auto Arm Wrestling with best-unlocked or selected NPC, automatic running to a free table and consecutive matches. It also improves Sled stamina recovery and performance, with all new controls and runtime statuses translated into ten languages. The NPC match loop was confirmed by the user in Wave.
 
@@ -150,6 +150,8 @@ School Hub 4.89.1 fixes Anime Adventures startup after key verification. Anime A
 School Hub 4.90.0 adds Restaurant Tycoon 3 v0.2.1 with Kaitun full auto farm, restaurant service, objectives, crops, shops, staff and menu tools, saved blueprints, build previews and queued building. Its interface includes all ten languages; uptime, ping and the frame-rate limiter control are removed. Anime Adventures v0.1.3 reduces redundant GUI redraws while preserving its gameplay modules and callbacks. The hub now supports 79 games and 202 place routes.
 
 School Hub 4.91.0 adds +1 Heat a Knife v0.1.0: full auto farm, heating and slicing cycles, rebirths, knives, egg hatching, pets and fusion, flames, sequential trails, rewards, owned potions and unlocked-world travel. The game has 14 pages, 92 controls, 25 activity switches and all ten languages. Egg opening teleports to the stand, slices when ready and closes after the pet reveal. The hub now supports 80 games and 203 place routes.
+
+School Hub 4.92.0 adds Gym Monster 0.1.0: balanced muscle and endurance training, rapid normal training taps, training combo circles, NPC competition bubbles, arm wrestling, serialized egg reveals, protected pet fusion, best owned pets/coaches/equipment/auras, cash coach recruitment, rebirth and unlocked-world progression, daily/weekly/event rewards and session controls. All 65 controls are included across 12 standard sections, with ten-language labels, hints and statuses. The expanded menu retains the native game cursor and right-mouse camera control. The user accepted 0.1.1-test in Wave; its native logs show successful training and competition popup activations plus a confirmed egg grant. All prior 80 game factories, 203 place routes and 35 accepted design artifacts are preserved; the hub now supports 81 games and 204 routes.
 
 Run the hub using the existing command:
 
