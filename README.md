@@ -145,6 +145,8 @@ School Hub 4.88.0 updates Power Lifters to 0.5.0: Auto Arm Wrestling with best-u
 
 School Hub 4.89.0 adds 2 Player Army Tycoon 0.1.0: automatic cash collection and base construction, background airdrop checks with temporary collection trips, build-and-rebirth automation, playtime/daily/group/quest rewards, camera aim settings, enemy highlights, weapon selection, revenge credits and spectating. All 39 source controls are included across 11 standard sections, with ten-language labels, hints and runtime statuses. The expanded menu retains the native game cursor and right-mouse camera control. The user accepted the 0.1.1-test build in Wave. All prior 77 game factories, 199 place routes and 35 accepted design artifacts are preserved; the hub now supports 78 games and 200 routes.
 
+School Hub 4.89.1 fixes Anime Adventures startup after key verification. Anime Adventures 0.1.2 restores the local School Hub interface handoff without changing gameplay features. The other 77 games and all 200 place routes are preserved.
+
 Run the hub using the existing command:
 
 ```lua
