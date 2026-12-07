@@ -149,6 +149,8 @@ School Hub 4.89.1 fixes Anime Adventures startup after key verification. Anime A
 
 School Hub 4.90.0 adds Restaurant Tycoon 3 v0.2.1 with Kaitun full auto farm, restaurant service, objectives, crops, shops, staff and menu tools, saved blueprints, build previews and queued building. Its interface includes all ten languages; uptime, ping and the frame-rate limiter control are removed. Anime Adventures v0.1.3 reduces redundant GUI redraws while preserving its gameplay modules and callbacks. The hub now supports 79 games and 202 place routes.
 
+School Hub 4.91.0 adds +1 Heat a Knife v0.1.0: full auto farm, heating and slicing cycles, rebirths, knives, egg hatching, pets and fusion, flames, sequential trails, rewards, owned potions and unlocked-world travel. The game has 14 pages, 92 controls, 25 activity switches and all ten languages. Egg opening teleports to the stand, slices when ready and closes after the pet reveal. The hub now supports 80 games and 203 place routes.
+
 Run the hub using the existing command:
 
 ```lua
