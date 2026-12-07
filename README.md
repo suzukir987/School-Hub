@@ -147,6 +147,8 @@ School Hub 4.89.0 adds 2 Player Army Tycoon 0.1.0: automatic cash collection and
 
 School Hub 4.89.1 fixes Anime Adventures startup after key verification. Anime Adventures 0.1.2 restores the local School Hub interface handoff without changing gameplay features. The other 77 games and all 200 place routes are preserved.
 
+School Hub 4.90.0 adds Restaurant Tycoon 3 v0.2.1 with Kaitun full auto farm, restaurant service, objectives, crops, shops, staff and menu tools, saved blueprints, build previews and queued building. Its interface includes all ten languages; uptime, ping and the frame-rate limiter control are removed. Anime Adventures v0.1.3 reduces redundant GUI redraws while preserving its gameplay modules and callbacks. The hub now supports 79 games and 202 place routes.
+
 Run the hub using the existing command:
 
 ```lua
