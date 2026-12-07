@@ -1,6 +1,6 @@
 # School Hub
 
-School Hub supports 77 games, including Build Outdoor Houses, Throw An Egg Into Space, 99 Nights in the Forest, One Tap, Volley Bomb, Summon a Pet Army, BlockSpin, Scare Your Favorite Streamer, CRAZY 8 Ball, Flat the Mountain, Blade Ball, Jump for Cases, Run a Christmas Tree Lot, Harpoon a Fish, Net a Fish, Voxel Wars, Ant Evolution and +1 Sukuna Evolution, with one shared Auth, Loading and Hub design. Appearance and language preferences carry across games; gameplay settings stay specific to each game.
+School Hub supports 78 games, including Build Outdoor Houses, Throw An Egg Into Space, 99 Nights in the Forest, One Tap, Volley Bomb, Summon a Pet Army, BlockSpin, Scare Your Favorite Streamer, CRAZY 8 Ball, Flat the Mountain, Blade Ball, Jump for Cases, Run a Christmas Tree Lot, Harpoon a Fish, Net a Fish, Voxel Wars, Ant Evolution and +1 Sukuna Evolution, with one shared Auth, Loading and Hub design. Appearance and language preferences carry across games; gameplay settings stay specific to each game.
 
 Power Lifters 0.5.0 adds Auto Arm Wrestling with best-unlocked or selected NPC, automatic running to a free table and consecutive matches. It also improves Sled stamina recovery and performance, with all new controls and runtime statuses translated into ten languages. The NPC match loop was confirmed by the user in Wave.
 
@@ -142,6 +142,8 @@ School Hub 4.86.0 adds +1 Samurai Adventure 0.1.0: complete automatic farming, s
 School Hub 4.87.0 adds Super Power Training Simulator 0.1.0: Auto Main Quest, five training stats, automatic training-area selection, ten NPC areas, weights, stat multipliers, equipment, crafting, daily and weekly tasks, collection rewards and teleport destinations. The shared interface has 13 pages, matching SVG icons and all ten languages. All 76 prior game integrations and 198 prior place routes are preserved; 77 games and 199 place routes are now supported.
 
 School Hub 4.88.0 updates Power Lifters to 0.5.0: Auto Arm Wrestling with best-unlocked or selected NPC, automatic running to a free table, consecutive NPC matches, more reliable sled stamina recovery, reduced repeated scanning and UI work, and complete translations for the new controls and runtime statuses in all ten languages. All 77 games and 199 place routes are preserved.
+
+School Hub 4.89.0 adds 2 Player Army Tycoon 0.1.0: automatic cash collection and base construction, background airdrop checks with temporary collection trips, build-and-rebirth automation, playtime/daily/group/quest rewards, camera aim settings, enemy highlights, weapon selection, revenge credits and spectating. All 39 source controls are included across 11 standard sections, with ten-language labels, hints and runtime statuses. The expanded menu retains the native game cursor and right-mouse camera control. The user accepted the 0.1.1-test build in Wave. All prior 77 game factories, 199 place routes and 35 accepted design artifacts are preserved; the hub now supports 78 games and 200 routes.
 
 Run the hub using the existing command:
 
