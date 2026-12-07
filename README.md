@@ -153,6 +153,8 @@ School Hub 4.91.0 adds +1 Heat a Knife v0.1.0: full auto farm, heating and slici
 
 School Hub 4.92.0 adds Gym Monster 0.1.0: balanced muscle and endurance training, rapid normal training taps, training combo circles, NPC competition bubbles, arm wrestling, serialized egg reveals, protected pet fusion, best owned pets/coaches/equipment/auras, cash coach recruitment, rebirth and unlocked-world progression, daily/weekly/event rewards and session controls. All 65 controls are included across 12 standard sections, with ten-language labels, hints and statuses. The expanded menu retains the native game cursor and right-mouse camera control. The user accepted 0.1.1-test in Wave; its native logs show successful training and competition popup activations plus a confirmed egg grant. All prior 80 game factories, 203 place routes and 35 accepted design artifacts are preserved; the hub now supports 81 games and 204 routes.
 
+School Hub 4.93.0 adds Death Ball v0.1.0: Auto Parry, close-range parry assistance, champion abilities, a smooth parry visualizer, ball/player overlays, movement helpers, owned equipment and emotes, ready rewards and local scene settings. The game has 10 pages, 168 controls, 68 optional activity switches and all ten languages. Page transitions keep native text sharp. The hub now supports 82 games and 205 place routes.
+
 Run the hub using the existing command:
 
 ```lua
