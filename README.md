@@ -155,6 +155,8 @@ School Hub 4.92.0 adds Gym Monster 0.1.0: balanced muscle and endurance training
 
 School Hub 4.93.0 adds Death Ball v0.1.0: Auto Parry, close-range parry assistance, champion abilities, a smooth parry visualizer, ball/player overlays, movement helpers, owned equipment and emotes, ready rewards and local scene settings. The game has 10 pages, 168 controls, 68 optional activity switches and all ten languages. Page transitions keep native text sharp. The hub now supports 82 games and 205 place routes.
 
+School Hub 4.93.1 fixes Death Ball launcher support across all 19 officially listed places, including Standard Lobby, ranked, beginner, mobile, event and other game destinations. The server delivery and the game entry use the same explicit place list. Death Ball is now v0.1.1; gameplay features, translations and shared design are preserved. The hub supports 82 games and 223 place routes.
+
 Run the hub using the existing command:
 
 ```lua
