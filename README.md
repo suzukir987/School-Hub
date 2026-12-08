@@ -1,6 +1,6 @@
 # School Hub
 
-School Hub supports 81 games, including Build Outdoor Houses, Throw An Egg Into Space, 99 Nights in the Forest, One Tap, Volley Bomb, Summon a Pet Army, BlockSpin, Scare Your Favorite Streamer, CRAZY 8 Ball, Flat the Mountain, Blade Ball, Jump for Cases, Run a Christmas Tree Lot, Harpoon a Fish, Net a Fish, Voxel Wars, Ant Evolution and +1 Sukuna Evolution, with one shared Auth, Loading and Hub design. Appearance and language preferences carry across games; gameplay settings stay specific to each game.
+School Hub supports 84 games, including Build Outdoor Houses, Throw An Egg Into Space, 99 Nights in the Forest, One Tap, Volley Bomb, Summon a Pet Army, BlockSpin, Scare Your Favorite Streamer, CRAZY 8 Ball, Flat the Mountain, Blade Ball, Jump for Cases, Run a Christmas Tree Lot, Harpoon a Fish, Net a Fish, Voxel Wars, Ant Evolution and +1 Sukuna Evolution, with one shared Auth, Loading and Hub design. Appearance and language preferences carry across games; gameplay settings stay specific to each game.
 
 Power Lifters 0.5.0 adds Auto Arm Wrestling with best-unlocked or selected NPC, automatic running to a free table and consecutive matches. It also improves Sled stamina recovery and performance, with all new controls and runtime statuses translated into ten languages. The NPC match loop was confirmed by the user in Wave.
 
@@ -160,6 +160,8 @@ School Hub 4.93.1 fixes Death Ball launcher support across all 19 officially lis
 School Hub 4.94.0 adds Plant grass on Mars v0.1.0: teleport-based soil spreading and watering, real dispenser refills, tool and upgrade automation, owned robots and vehicles, colony goals, saves and expedition setup. Separate lobby and Mars menus support all ten languages. Activities start disabled. The hub now supports 83 games and 224 place routes.
 
 School Hub 4.94.1 updates +1 Gun Forge to v0.1.7 with World 5, all 91 current ore choices and exact forge batch amounts. Blade Ball v0.2.1 recognizes all 29 current places in its universe, including Mobile, Pro and Ranked servers. The hub supports 83 games and 252 place routes.
+
+School Hub 4.95.0 adds Brookhaven RP 0.1.1 with 377 controls across 19 standard sections: character and roleplay, avatars, tools, houses, vehicles, travel, player interactions, protection, music, emotes, world settings, reticle, graphics, props and session tools. It includes 26 integrated prop controllers, native cursor/RMB support and native-text tab transitions. Ten-language presentation contains 1473 phrases; 307 translation cells were refined. Protected or unavailable external prop loaders and independent third-party script panels are not bundled. The previous 83 game factories, 252 place routes, working startup protocol and 35 accepted design artifacts are preserved. The hub now supports 84 games and 253 routes. Local source/protected, signed-bootstrap and cold-start checks pass; live Roblox gameplay and device acceptance remain pending.
 
 Run the hub using the existing command:
 
