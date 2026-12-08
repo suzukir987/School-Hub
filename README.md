@@ -157,6 +157,8 @@ School Hub 4.93.0 adds Death Ball v0.1.0: Auto Parry, close-range parry assistan
 
 School Hub 4.93.1 fixes Death Ball launcher support across all 19 officially listed places, including Standard Lobby, ranked, beginner, mobile, event and other game destinations. The server delivery and the game entry use the same explicit place list. Death Ball is now v0.1.1; gameplay features, translations and shared design are preserved. The hub supports 82 games and 223 place routes.
 
+School Hub 4.94.0 adds Plant grass on Mars v0.1.0: teleport-based soil spreading and watering, real dispenser refills, tool and upgrade automation, owned robots and vehicles, colony goals, saves and expedition setup. Separate lobby and Mars menus support all ten languages. Activities start disabled. The hub now supports 83 games and 224 place routes.
+
 Run the hub using the existing command:
 
 ```lua
