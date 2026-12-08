@@ -159,6 +159,8 @@ School Hub 4.93.1 fixes Death Ball launcher support across all 19 officially lis
 
 School Hub 4.94.0 adds Plant grass on Mars v0.1.0: teleport-based soil spreading and watering, real dispenser refills, tool and upgrade automation, owned robots and vehicles, colony goals, saves and expedition setup. Separate lobby and Mars menus support all ten languages. Activities start disabled. The hub now supports 83 games and 224 place routes.
 
+School Hub 4.94.1 updates +1 Gun Forge to v0.1.7 with World 5, all 91 current ore choices and exact forge batch amounts. Blade Ball v0.2.1 recognizes all 29 current places in its universe, including Mobile, Pro and Ranked servers. The hub supports 83 games and 252 place routes.
+
 Run the hub using the existing command:
 
 ```lua
