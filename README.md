@@ -163,6 +163,8 @@ School Hub 4.94.1 updates +1 Gun Forge to v0.1.7 with World 5, all 91 current or
 
 School Hub 4.95.0 adds Brookhaven RP 0.1.1 with 377 controls across 19 standard sections: character and roleplay, avatars, tools, houses, vehicles, travel, player interactions, protection, music, emotes, world settings, reticle, graphics, props and session tools. It includes 26 integrated prop controllers, native cursor/RMB support and native-text tab transitions. Ten-language presentation contains 1473 phrases; 307 translation cells were refined. Protected or unavailable external prop loaders and independent third-party script panels are not bundled. The previous 83 game factories, 252 place routes, working startup protocol and 35 accepted design artifacts are preserved. The hub now supports 84 games and 253 routes. Local source/protected, signed-bootstrap and cold-start checks pass; live Roblox gameplay and device acceptance remain pending.
 
+School Hub 4.96.0 adds Chop a Tree and Grow an Egg v0.1.0: full farming cycle, chopping, fruit delivery, strength training, incubators, ready-egg hatching, pets, mounts, trails, garden and rewards. Tween at character speed is the default with optional custom speed; teleport is explicitly marked with ban risk. All ten languages are supported. The hub now supports 85 games and 254 place routes.
+
 Run the hub using the existing command:
 
 ```lua
