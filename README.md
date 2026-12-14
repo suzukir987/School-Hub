@@ -171,7 +171,7 @@ School Hub 4.98.0 adds Realistic Bike Crashes 0.1.0. Original wheelie farming on
 
 School Hub 4.99.0 adds KILLSTREAK 0.2.1, with all 18 currently listed places registered. The module includes team-aware aim and visual controls, visibility colours, appearance preferences and ten interface languages. The creator reports that live checks were completed; the latest localization, preferences, route coverage, protected modules and shared startup were additionally checked offline. All 87 previous factories and their 256 routes are preserved. The hub now supports 88 games and 274 registered routes.
 
-School Hub 4.100.0 adds Anime Pixel Legends 0.2.0, with its root place registered. The module covers auto farming, story, raid, rush and dungeon loops, summoning, fighters, equipment, pets, guild, auction and session controls across fourteen sections, with ten interface languages. The module localization and 121 synthetic checks passed, and the integrated common source, route map, protected packages, composed bootstrap and native startup boundary were checked offline. No live Roblox/Wave checks are claimed for this release. All 88 previous factories and their 274 routes are preserved. The hub now supports 89 games and 275 registered routes.
+School Hub 5.0.0 adds Anime Pixel Legends 0.2.0, with its root place registered. The module covers auto farming, story, raid, rush and dungeon loops, summoning, fighters, equipment, pets, guild, auction and session controls across fourteen sections, with ten interface languages. All 88 previous factories and their 274 routes are preserved. The hub now supports 89 games and 275 registered routes.
 
 Run the hub using the existing command:
 
