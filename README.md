@@ -1,6 +1,6 @@
 # School Hub
 
-School Hub supports 89 games, including Build Outdoor Houses, Throw An Egg Into Space, 99 Nights in the Forest, One Tap, Volley Bomb, Summon a Pet Army, BlockSpin, Scare Your Favorite Streamer, CRAZY 8 Ball, Flat the Mountain, Blade Ball, Jump for Cases, Run a Christmas Tree Lot, Harpoon a Fish, Net a Fish, Voxel Wars, Ant Evolution and +1 Sukuna Evolution, with one shared Auth, Loading and Hub design. Appearance and language preferences carry across games; gameplay settings stay specific to each game.
+School Hub supports 90 games, including Build Outdoor Houses, Throw An Egg Into Space, 99 Nights in the Forest, One Tap, Volley Bomb, Summon a Pet Army, BlockSpin, Scare Your Favorite Streamer, CRAZY 8 Ball, Flat the Mountain, Blade Ball, Jump for Cases, Run a Christmas Tree Lot, Harpoon a Fish, Net a Fish, Voxel Wars, Ant Evolution and +1 Sukuna Evolution, with one shared Auth, Loading and Hub design. Appearance and language preferences carry across games; gameplay settings stay specific to each game.
 
 Power Lifters 0.5.0 adds Auto Arm Wrestling with best-unlocked or selected NPC, automatic running to a free table and consecutive matches. It also improves Sled stamina recovery and performance, with all new controls and runtime statuses translated into ten languages. The NPC match loop was confirmed by the user in Wave.
 
@@ -172,6 +172,8 @@ School Hub 4.98.0 adds Realistic Bike Crashes 0.1.0. Original wheelie farming on
 School Hub 4.99.0 adds KILLSTREAK 0.2.1, with all 18 currently listed places registered. The module includes team-aware aim and visual controls, visibility colours, appearance preferences and ten interface languages. The creator reports that live checks were completed; the latest localization, preferences, route coverage, protected modules and shared startup were additionally checked offline. All 87 previous factories and their 256 routes are preserved. The hub now supports 88 games and 274 registered routes.
 
 School Hub 5.0.0 adds Anime Pixel Legends 0.2.0, with its root place registered. The module covers auto farming, story, raid, rush and dungeon loops, summoning, fighters, equipment, pets, guild, auction and session controls across fourteen sections, with ten interface languages. All 88 previous factories and their 274 routes are preserved. The hub now supports 89 games and 275 registered routes.
+
+School Hub 5.1.0 adds Chicken Farm 0.2.0, with its root place registered. The module covers egg and cash farming, deposits, chicken purchases and merges, processing and buy-tier upgrades, gem upgrades, rebirths, offline, group, index, playtime and obby rewards, codes, collectables, lucky and Christmas blocks, the Christmas event shop, and teleport controls across seven sections. All ten interface languages are present; the 136-row, 1,360-cell locale catalog, sixteen synthetic feature cases, the localization runtime check and the built-UI audit passed offline. The integrated common source, route map, protected packages, composed bootstrap and native startup boundary were also checked offline. No live Roblox/Wave checks are claimed for this release. All 89 previous factories and their 275 routes are preserved. The hub now supports 90 games and 276 registered routes.
 
 Run the hub using the existing command:
 
