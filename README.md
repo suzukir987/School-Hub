@@ -209,6 +209,8 @@ School Hub 5.2.15 adds Ability Craft 0.1.0 for its root place. Kaitun plays the 
 
 School Hub 5.2.16 updates +1 Gun Forge to 0.1.8 for the game's 2026-12-20 update. The hub now starts in World 6 (Candy Kingdom), and auto next world can travel there. Stages up to 345, the new ores and the new forge tiers are read from the game itself. Auto upgrades now also buy upgrades priced in Stardust, Ice Gems and Sugar, each with its own reserve. The new settings are translated into all ten hub languages. The 1411 synthetic cases over the captured game data, in source and protected form, and the integrated-package checks passed offline; this release build is not claimed as tested live, and World 6 was not inspected. All 103 other factories and their routes are preserved. The hub supports 104 games and 306 registered routes.
 
+School Hub 5.2.17 updates Blade Ball to 0.2.6. Parry now always uses the F key: the old remote parry path (and with it Parry Method, Curves and Target Lock) is removed, so Auto Parry, Trigger Bot and Spam work again. The Auto Parry status line no longer shows unrelated notifications. The user reported the 0.2.6 test candidate working in Blade Ball before release; the protected release build is not claimed as tested live. All 103 other factories and their routes are preserved. The hub supports 104 games and 306 registered routes.
+
 Run the hub using the existing command:
 
 ```lua
