@@ -1,5 +1,5 @@
 -- School Hub: exact approved bootstrap, one native scheduler handoff.
-local source = game:HttpGet("https://raw.githubusercontent.com/suzukir987/School-Hub/2b88464c416e7f531ae5b0847e29563f983cb5a9/bootstrap.lua")
+local source = game:HttpGet("https://raw.githubusercontent.com/suzukir987/School-Hub/6c041955362425d5d66565b20209939cf682cdc3/bootstrap.lua")
 local start, reason = loadstring(source)
 assert(type(start) == "function", reason or "School Hub bootstrap could not be compiled.")
 task.defer(start)
