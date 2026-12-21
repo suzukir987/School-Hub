@@ -211,6 +211,8 @@ School Hub 5.2.16 updates +1 Gun Forge to 0.1.8 for the game's 2026-12-20 update
 
 School Hub 5.2.17 updates Blade Ball to 0.2.6. Parry now always uses the F key: the old remote parry path (and with it Parry Method, Curves and Target Lock) is removed, so Auto Parry, Trigger Bot and Spam work again. The Auto Parry status line no longer shows unrelated notifications. The user reported the 0.2.6 test candidate working in Blade Ball before release; the protected release build is not claimed as tested live. All 103 other factories and their routes are preserved. The hub supports 104 games and 306 registered routes.
 
+School Hub 5.2.18 updates Power Lifters to 0.6.0, the Christmas update. New on the Rewards tab: the advent calendar, opening presents, claiming Saint Nick's story, daily and hourly quests, and the Candy Cane shop with an item selection and a Candy Cane reserve. Sled Push respects the new daily run limit, the Seraph bar and its 600 kg plates are supported, and playtime rewards are claimed without opening the rewards menu first. The new texts are translated into all hub languages. The user ran the 0.6.0 test candidate in Power Lifters before release; the protected release build is not claimed as tested live. All 103 other factories and their routes are preserved. The hub supports 104 games and 306 registered routes.
+
 Run the hub using the existing command:
 
 ```lua
