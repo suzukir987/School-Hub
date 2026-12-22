@@ -225,6 +225,8 @@ School Hub 5.2.23 adds Ragdoll Tycoon 0.1.0. It teleports to enemies and swings 
 
 School Hub 5.2.24 updates Anime Pixel Legends to 0.3.0 for the game's Update 4. New: Kaitun, one button that fights, clears the story, visits bosses, summons, builds the team and collects rewards. Also new: the season arena, the Krampus raid, Christmas quests and shop, raids for missing medals. The menu was rewritten and translated into all hub languages. Farming goes on while the Roblox window is minimized, a request that never returns no longer blocks the rest, and active features start again after a rejoin. An earlier test build ran live; the fixes made after it were checked offline and are not claimed as tested live. The other 107 factories, all 315 routes and the shared components are unchanged. The hub supports 108 games and 315 registered routes.
 
+School Hub 5.2.25 replaces Tap Simulator REBORN with a new 0.2.0 version for the game's Christmas update. New: Kaitun, one button that clicks, rebirths, buys islands and the second world, hatches eggs, builds the team, crafts pets and collects rewards. Also new: the sleigh and the frozen chest, the Advent calendar, the winter pass, rainbow pets, expeditions, treasure maps, the honey pot, codes, gifts, chests and stars. The menu was rewritten and translated into all hub languages. Three test builds ran live; not every feature was seen working there, and the release build itself was checked offline only. The other 107 factories, all 315 routes and the shared components are unchanged. The hub supports 108 games and 315 registered routes.
+
 Run the hub using the existing command:
 
 ```lua
