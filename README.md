@@ -233,6 +233,8 @@ School Hub 5.3.0 is a general update for all 109 games. The menu does far less w
 
 School Hub 5.3.1 updates Flip for Profit to 0.1.2. Stolen cars no longer fill the garage: the hub does not buy them. New never sell list and Keep limited cars, an optional way to lose the police with stolen cars you own, five-star listings, cash offers, deliveries from where the car is parked, deals chosen by profit for the time they take, session profit and profit per hour. Checked offline; the release build was not run in Roblox.
 
+School Hub 5.3.3 updates Chop a Tree and Grow an Egg to 0.2.0 for the current version of the game. New: Kaitun (one switch plays the whole game), far forest zones, garden, Primal Altar, Christmas event, codes and free training bubbles. Corrected: selling pets, garden purchases, prices above 1e30, the four egg limit of the pen, walking into solid objects. Checked offline; two earlier test builds ran live, the release build was not run in Roblox.
+
 Run the hub using the existing command:
 
 ```lua
