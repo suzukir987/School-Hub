@@ -235,6 +235,8 @@ School Hub 5.3.1 updates Flip for Profit to 0.1.2. Stolen cars no longer fill th
 
 School Hub 5.3.3 updates Chop a Tree and Grow an Egg to 0.2.0 for the current version of the game. New: Kaitun (one switch plays the whole game), far forest zones, garden, Primal Altar, Christmas event, codes and free training bubbles. Corrected: selling pets, garden purchases, prices above 1e30, the four egg limit of the pen, walking into solid objects. Checked offline; two earlier test builds ran live, the release build was not run in Roblox.
 
+School Hub 5.3.4 updates Steal an Anime Pack to 0.2.0, written again for the current version of the game. New: Kaitun (one switch plays the whole loop), mutations and pack merging, summons, crafting, grade and trait rolls, Christmas gifts, Dragon Bolls and three more dungeon places. Corrected: stuck movement, rejected pack positions, trips that ended after nightfall. Checked offline; three test builds ran live, the release build and the dungeons were not run in Roblox.
+
 Run the hub using the existing command:
 
 ```lua
