@@ -231,6 +231,8 @@ School Hub 5.2.26 adds Pet Simulator 99 0.1.0 for its four worlds. It farms the 
 
 School Hub 5.3.0 is a general update for all 109 games. The menu does far less work per second, the start file is five times smaller, and one menu error no longer freezes the menu or stops the script. New in the settings of every game: Server and help (rejoin, another server, a report for support). A pasted key is checked at once, a failed start says why, and tabs that were still in English are translated. Layout corrections for phones, long captions and the Pearl theme. Checked offline for all games; one earlier test build ran live in Pet Simulator 99, the release build itself did not.
 
+School Hub 5.3.1 updates Flip for Profit to 0.1.2. Stolen cars no longer fill the garage: the hub does not buy them. New never sell list and Keep limited cars, an optional way to lose the police with stolen cars you own, five-star listings, cash offers, deliveries from where the car is parked, deals chosen by profit for the time they take, session profit and profit per hour. Checked offline; the release build was not run in Roblox.
+
 Run the hub using the existing command:
 
 ```lua
