@@ -239,6 +239,8 @@ School Hub 5.3.4 updates Steal an Anime Pack to 0.2.0, written again for the cur
 
 School Hub 5.3.5 corrects lists with several choices in ten games: Power Lifters, Bike Universe, Mechanic Legends, Drill to Earth's Core, Half Punch, Snipe For Animals, Shoot Arrows For Animals, Cheat During The Test, Steal with Spider Arms and Build A Boat For Treasure. Chosen options keep their ticks; Select all, Clear and the search line no longer cover the options. Checked offline; not run in Roblox.
 
+School Hub 5.3.6 adds Hyper Realistic Ragdoll 0.1.0: Kaitun (KOs with teleports from dummy to dummy, revives, daily tests, stickers, gifts, calendar, records), buttons for all dummies at once, lab controls, maps, machines, events, vehicles, teleports and ESP. Only the single-player place is supported. Checked offline; two test builds ran live, the release build, the events, the vehicles and the dummy buttons were not run in Roblox.
+
 Run the hub using the existing command:
 
 ```lua
