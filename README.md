@@ -237,6 +237,8 @@ School Hub 5.3.3 updates Chop a Tree and Grow an Egg to 0.2.0 for the current ve
 
 School Hub 5.3.4 updates Steal an Anime Pack to 0.2.0, written again for the current version of the game. New: Kaitun (one switch plays the whole loop), mutations and pack merging, summons, crafting, grade and trait rolls, Christmas gifts, Dragon Bolls and three more dungeon places. Corrected: stuck movement, rejected pack positions, trips that ended after nightfall. Checked offline; three test builds ran live, the release build and the dungeons were not run in Roblox.
 
+School Hub 5.3.5 corrects lists with several choices in ten games: Power Lifters, Bike Universe, Mechanic Legends, Drill to Earth's Core, Half Punch, Snipe For Animals, Shoot Arrows For Animals, Cheat During The Test, Steal with Spider Arms and Build A Boat For Treasure. Chosen options keep their ticks; Select all, Clear and the search line no longer cover the options. Checked offline; not run in Roblox.
+
 Run the hub using the existing command:
 
 ```lua
