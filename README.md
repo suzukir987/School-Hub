@@ -241,6 +241,8 @@ School Hub 5.3.5 corrects lists with several choices in ten games: Power Lifters
 
 School Hub 5.3.6 adds Hyper Realistic Ragdoll 0.1.0: Kaitun (KOs with teleports from dummy to dummy, revives, daily tests, stickers, gifts, calendar, records), buttons for all dummies at once, lab controls, maps, machines, events, vehicles, teleports and ESP. Only the single-player place is supported. Checked offline; two test builds ran live, the release build, the events, the vehicles and the dummy buttons were not run in Roblox.
 
+School Hub 5.3.7 adds Steal An Egg 0.1.0: Kaitun (walks to the best egg it can bring home, plants, hatches, keeps the best pets in the pen, sells spare ones, trains, upgrades and collects free rewards), detours around traps of other players, pet fusing, bat aura, walking to any area and ESP. The character walks at its own speed, no teleports. Only the main place is supported. Checked offline; four test builds ran live: the first one, with another way of moving, was kicked twice by the game's anti-cheat, the last one was not kicked while it was watched. The release build and the detour around a trap were not seen in Roblox.
+
 Run the hub using the existing command:
 
 ```lua
