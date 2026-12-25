@@ -251,6 +251,8 @@ School Hub 5.3.10 updates Barber Empire to 0.2.0, written again for the current 
 
 School Hub 5.3.11 updates Chicken Farm to 0.3.0, written again for the current version of the game. New: Kaitun (one switch runs the whole farm), purchases that bring the next rebirth sooner, chickens bought in packs of up to 100,000, selling at a good egg price, daily and calendar rewards, places for limited chickens and protection from the idle move to another server. Corrected: every egg on the plot is collected, chickens are taken out of opened lucky blocks, index rewards are claimed, purchases no longer eat the cash for a rebirth. Checked offline; two short test builds ran live without errors. The release build was not run in Roblox.
 
+School Hub 5.3.12 adds Crash Down a Hill 0.1.0: Kaitun (drives to the bottom, wrecks the car there, buys cars, upgrades, maps and ramps, rebirths, picks perks and collects the free rewards), auto run with its own steering, three ways of wrecking that are compared by the damage they do, car tuning, own gravity, Christmas presents and event cars. The hill and the Playground are supported. Checked offline; two test builds ran live for eight paid runs without errors. The steering was rewritten after the last live run because tall cars tipped over; the release build was not run in Roblox.
+
 Run the hub using the existing command:
 
 ```lua
