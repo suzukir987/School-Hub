@@ -247,6 +247,8 @@ School Hub 5.3.8 adds RIVALS 0.1.0, the first game that opens without a key: aim
 
 School Hub 5.3.9 updates Throw Food For Animals to 0.2.0, written again for the current version of the game. New: Kaitun (one switch plays the whole game), smart turns of training and throws, aim at an area or at missing animals, sale rules, eggs, offline income, index trails, Christmas rewards, protection from the idle move to another server and a performance page. Corrected: game windows no longer stop the farm, purchases use the price the game shows, the event stand beside the throwing line no longer blocks the way. Checked offline; two test builds ran live and the second one threw at full power by itself. The release build was not run in Roblox.
 
+School Hub 5.3.10 updates Barber Empire to 0.2.0, written again for the current version of the game. New: Kaitun (one switch runs the whole salon), finishing products, best paying customers and orders first, barber stations, salon skins, branches, prize wheel, hair research, Santa gifts and holiday styles, photo wall and playtime gifts. Corrected: haircuts count every tool you own, a customer who never reaches the chair no longer stops the farm, the floor is swept before every customer, pass tiers are not asked for twice. Checked offline; a test build ran live for about five minutes with 11 five-star haircuts and no errors. The release build was not run in Roblox.
+
 Run the hub using the existing command:
 
 ```lua
