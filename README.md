@@ -249,6 +249,8 @@ School Hub 5.3.9 updates Throw Food For Animals to 0.2.0, written again for the 
 
 School Hub 5.3.10 updates Barber Empire to 0.2.0, written again for the current version of the game. New: Kaitun (one switch runs the whole salon), finishing products, best paying customers and orders first, barber stations, salon skins, branches, prize wheel, hair research, Santa gifts and holiday styles, photo wall and playtime gifts. Corrected: haircuts count every tool you own, a customer who never reaches the chair no longer stops the farm, the floor is swept before every customer, pass tiers are not asked for twice. Checked offline; a test build ran live for about five minutes with 11 five-star haircuts and no errors. The release build was not run in Roblox.
 
+School Hub 5.3.11 updates Chicken Farm to 0.3.0, written again for the current version of the game. New: Kaitun (one switch runs the whole farm), purchases that bring the next rebirth sooner, chickens bought in packs of up to 100,000, selling at a good egg price, daily and calendar rewards, places for limited chickens and protection from the idle move to another server. Corrected: every egg on the plot is collected, chickens are taken out of opened lucky blocks, index rewards are claimed, purchases no longer eat the cash for a rebirth. Checked offline; two short test builds ran live without errors. The release build was not run in Roblox.
+
 Run the hub using the existing command:
 
 ```lua
