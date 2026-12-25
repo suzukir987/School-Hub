@@ -243,6 +243,8 @@ School Hub 5.3.6 adds Hyper Realistic Ragdoll 0.1.0: Kaitun (KOs with teleports 
 
 School Hub 5.3.7 adds Steal An Egg 0.1.0: Kaitun (walks to the best egg it can bring home, plants, hatches, keeps the best pets in the pen, sells spare ones, trains, upgrades and collects free rewards), detours around traps of other players, pet fusing, bat aura, walking to any area and ESP. The character walks at its own speed, no teleports. Only the main place is supported. Checked offline; four test builds ran live: the first one, with another way of moving, was kicked twice by the game's anti-cheat, the last one was not kicked while it was watched. The release build and the detour around a trap were not seen in Roblox.
 
+School Hub 5.3.8 adds RIVALS 0.1.0, the first game that opens without a key: aim that moves the mouse, trigger bot, auto scope, safe reload, ESP that turns green when an enemy can be hit, no flash, no smoke, fullbright, wider view and crosshair. All six places of the game are supported. Every other game still needs a key. Checked offline; a test build ran live in one match without errors, with the trigger switched off. The release build and the start without a key were not seen in Roblox.
+
 Run the hub using the existing command:
 
 ```lua
