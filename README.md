@@ -253,6 +253,8 @@ School Hub 5.3.11 updates Chicken Farm to 0.3.0, written again for the current v
 
 School Hub 5.3.12 adds Crash Down a Hill 0.1.0: Kaitun (drives to the bottom, wrecks the car there, buys cars, upgrades, maps and ramps, rebirths, picks perks and collects the free rewards), auto run with its own steering, three ways of wrecking that are compared by the damage they do, car tuning, own gravity, Christmas presents and event cars. The hill and the Playground are supported. Checked offline; two test builds ran live for eight paid runs without errors. The steering was rewritten after the last live run because tall cars tipped over; the release build was not run in Roblox.
 
+School Hub 5.3.13 adds Superhero Sim 0.1.0: Kaitun (answers calls, finishes them, stops street crime, upgrades and collects the free rewards), three ways to fight, movement by teleport with a fallback to flight, Thunderclap and training upgrades, heroes, winter scenes and travel. The main city and Co-op City are supported. Checked offline; the test build ran live for about two and a half minutes: 35 teleports, none sent back, Alien Invasion and Your Double finished, Light the Tree in progress when Kaitun was switched off. Other calls and the release build were not run in Roblox.
+
 Run the hub using the existing command:
 
 ```lua
