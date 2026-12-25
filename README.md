@@ -245,6 +245,8 @@ School Hub 5.3.7 adds Steal An Egg 0.1.0: Kaitun (walks to the best egg it can b
 
 School Hub 5.3.8 adds RIVALS 0.1.0, the first game that opens without a key: aim that moves the mouse, trigger bot, auto scope, safe reload, ESP that turns green when an enemy can be hit, no flash, no smoke, fullbright, wider view and crosshair. All six places of the game are supported. Every other game still needs a key. Checked offline; a test build ran live in one match without errors, with the trigger switched off. The release build and the start without a key were not seen in Roblox.
 
+School Hub 5.3.9 updates Throw Food For Animals to 0.2.0, written again for the current version of the game. New: Kaitun (one switch plays the whole game), smart turns of training and throws, aim at an area or at missing animals, sale rules, eggs, offline income, index trails, Christmas rewards, protection from the idle move to another server and a performance page. Corrected: game windows no longer stop the farm, purchases use the price the game shows, the event stand beside the throwing line no longer blocks the way. Checked offline; two test builds ran live and the second one threw at full power by itself. The release build was not run in Roblox.
+
 Run the hub using the existing command:
 
 ```lua
