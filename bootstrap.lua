@@ -2,7 +2,7 @@ local start=(function(...)
 local _SHNativeStage
 do
  local env=type(getgenv)=='function'and getgenv()or _G
- local diagnostic={version=1,profile='native-compile-boundary-v1',stage='entry',hub='5.3.13'}
+ local diagnostic={version=1,profile='native-compile-boundary-v1',stage='entry',hub='5.3.14'}
  local stages=0
  _SHNativeStage=function(stage)
   diagnostic.stage=stage

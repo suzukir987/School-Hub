@@ -255,6 +255,8 @@ School Hub 5.3.12 adds Crash Down a Hill 0.1.0: Kaitun (drives to the bottom, wr
 
 School Hub 5.3.13 adds Superhero Sim 0.1.0: Kaitun (answers calls, finishes them, stops street crime, upgrades and collects the free rewards), three ways to fight, movement by teleport with a fallback to flight, Thunderclap and training upgrades, heroes, winter scenes and travel. The main city and Co-op City are supported. Checked offline; the test build ran live for about two and a half minutes: 35 teleports, none sent back, Alien Invasion and Your Double finished, Light the Tree in progress when Kaitun was switched off. Other calls and the release build were not run in Roblox.
 
+School Hub 5.3.14 updates Superhero Sim to 0.1.1. Rescue calls where the hero can carry several people at once, such as Tunnel Flood, no longer stand still at 0/6: Kaitun picks up everyone who fits and then brings them to safety. Pickups that ask for quick presses are tapped, people are set down inside tunnels and under roofs, and a call that does not move on is left even while a timer runs in its text. Checked offline; the release build was not run in Roblox.
+
 Run the hub using the existing command:
 
 ```lua
