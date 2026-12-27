@@ -257,6 +257,8 @@ School Hub 5.3.13 adds Superhero Sim 0.1.0: Kaitun (answers calls, finishes them
 
 School Hub 5.3.14 updates Superhero Sim to 0.1.1. Rescue calls where the hero can carry several people at once, such as Tunnel Flood, no longer stand still at 0/6: Kaitun picks up everyone who fits and then brings them to safety. Pickups that ask for quick presses are tapped, people are set down inside tunnels and under roofs, and a call that does not move on is left even while a timer runs in its text. Checked offline; the release build was not run in Roblox.
 
+School Hub 5.3.15 updates Fish for Secret Animals to 0.2.0, written again for the current version of the game. New: Kaitun (one switch plays the whole game), turns of fishing and training, Secret Cast, fast reveal, luck bubbles, baits, animal fusion, eggs, pets, relics, prestige, all free rewards and codes, Fireworks Town, the ice lake and teleports. Corrected: game windows no longer stop the farm, shiny, limited, locked and Kaiju animals are never sold, rods are bought in the order of the shop. Checked offline; one short test build ran live: casts, baits and rewards worked, training was not reached. The release build was not run in Roblox.
+
 Run the hub using the existing command:
 
 ```lua
