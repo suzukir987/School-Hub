@@ -261,6 +261,8 @@ School Hub 5.3.15 updates Fish for Secret Animals to 0.2.0, written again for th
 
 School Hub 5.3.16 updates Snipe For Animals to 0.2.0, written again for the current version of the game. New: Kaitun (one switch plays the whole game), shots without the scope, turns of hunting and training, the best animals in the pen with one request, presents, eggs, the Christmas Pass, candy canes, index and offline rewards, labels over the animals and teleports. Corrected: shots carry the lucky flag and the shot number of the current game, refusals of the server are read, the dummy upgrade names its level, favourite and kept animals are never sold. Checked offline; one short test build ran live: 11 shots, 8 catches, purchases and training worked, presents were not counted and were corrected afterwards. The release build was not run in Roblox.
 
+School Hub 5.3.17 updates Bee Swarm Simulator to 0.2.0, written again from the game's own code. New: Kaitun (one switch plays the whole game), hatching, feeding and buying, quests of the bears, bug hunts, treasures, stickers, codes, planters, the Blender, the Wind Shrine, labels and its own tab icons. The old functions were rewritten. Corrected during live tests on 2026-12-27: parts of the map that are not open yet are avoided, treasures are waited for as long as the server needs, the last honey is waited for, game windows close by themselves. Checked offline and in six live test builds with a young hive; functions for larger hives and the release build itself were not run in Roblox.
+
 Run the hub using the existing command:
 
 ```lua
