@@ -259,6 +259,8 @@ School Hub 5.3.14 updates Superhero Sim to 0.1.1. Rescue calls where the hero ca
 
 School Hub 5.3.15 updates Fish for Secret Animals to 0.2.0, written again for the current version of the game. New: Kaitun (one switch plays the whole game), turns of fishing and training, Secret Cast, fast reveal, luck bubbles, baits, animal fusion, eggs, pets, relics, prestige, all free rewards and codes, Fireworks Town, the ice lake and teleports. Corrected: game windows no longer stop the farm, shiny, limited, locked and Kaiju animals are never sold, rods are bought in the order of the shop. Checked offline; one short test build ran live: casts, baits and rewards worked, training was not reached. The release build was not run in Roblox.
 
+School Hub 5.3.16 updates Snipe For Animals to 0.2.0, written again for the current version of the game. New: Kaitun (one switch plays the whole game), shots without the scope, turns of hunting and training, the best animals in the pen with one request, presents, eggs, the Christmas Pass, candy canes, index and offline rewards, labels over the animals and teleports. Corrected: shots carry the lucky flag and the shot number of the current game, refusals of the server are read, the dummy upgrade names its level, favourite and kept animals are never sold. Checked offline; one short test build ran live: 11 shots, 8 catches, purchases and training worked, presents were not counted and were corrected afterwards. The release build was not run in Roblox.
+
 Run the hub using the existing command:
 
 ```lua
