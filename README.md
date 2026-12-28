@@ -263,6 +263,8 @@ School Hub 5.3.16 updates Snipe For Animals to 0.2.0, written again for the curr
 
 School Hub 5.3.17 updates Bee Swarm Simulator to 0.2.0, written again from the game's own code. New: Kaitun (one switch plays the whole game), hatching, feeding and buying, quests of the bears, bug hunts, treasures, stickers, codes, planters, the Blender, the Wind Shrine, labels and its own tab icons. The old functions were rewritten. Corrected during live tests on 2026-12-27: parts of the map that are not open yet are avoided, treasures are waited for as long as the server needs, the last honey is waited for, game windows close by themselves. Checked offline and in six live test builds with a young hive; functions for larger hives and the release build itself were not run in Roblox.
 
+School Hub 5.3.18 updates Murder Mystery 2 to 0.2.0, written again for the current version of the game. New: Kaitun (one switch for every role), coins and event tokens collected from under the floor, hiding with a full bag, the Christmas pass, event boxes, boxes for keys and coins, perks, map vote and ESP for flying knives. The old functions were rewritten: ESP, shooting with aim ahead, picking up the gun, stabbing and throwing the knife. Checked offline; a test build ran live for part of one round as innocent and collected coins without errors. Shots, the knife, boxes and the release build itself were not seen in Roblox.
+
 Run the hub using the existing command:
 
 ```lua
