@@ -267,6 +267,8 @@ School Hub 5.3.18 updates Murder Mystery 2 to 0.2.0, written again for the curre
 
 School Hub 5.3.19 adds Last Warzone 0.1.0: Kaitun (run after run with steering, road gems, upgrades, bonus soldiers, the free chest and the group reward), steering that shoots enemies in time, breaks towers, feeds gates, avoids obstacles and steps out of boss blows, upgrades by the best value, optional boosts that switch off when the server refuses a run, places of the lobby and performance settings. Checked offline; the test build ran live for one full run of level 1: 65 percent, 5200 coins, 13 upgrades and the free chest, no errors. A won level, the boosts, the group reward and the release build itself were not seen in Roblox.
 
+School Hub 5.3.20 adds Throw Powers for Superheroes 0.1.0: Kaitun (training, throws, the best heroes, fusion, upgrades, rewards and the event), throws tapped at full power, aim at a zone or at missing heroes, fusion of spare heroes by the game's own chances, purchases with limits, free rewards and codes, the Monarch event, travel, walking speed, performance settings and its own tab icons. Checked offline; the test build ran live for a short Kaitun session: 4 throws, 6 purchases, 7 rewards, no errors. Fusion, selling, eggs, event purchases and the release build itself were not seen in Roblox.
+
 Run the hub using the existing command:
 
 ```lua
