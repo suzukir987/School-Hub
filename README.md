@@ -265,6 +265,8 @@ School Hub 5.3.17 updates Bee Swarm Simulator to 0.2.0, written again from the g
 
 School Hub 5.3.18 updates Murder Mystery 2 to 0.2.0, written again for the current version of the game. New: Kaitun (one switch for every role), coins and event tokens collected from under the floor, hiding with a full bag, the Christmas pass, event boxes, boxes for keys and coins, perks, map vote and ESP for flying knives. The old functions were rewritten: ESP, shooting with aim ahead, picking up the gun, stabbing and throwing the knife. Checked offline; a test build ran live for part of one round as innocent and collected coins without errors. Shots, the knife, boxes and the release build itself were not seen in Roblox.
 
+School Hub 5.3.19 adds Last Warzone 0.1.0: Kaitun (run after run with steering, road gems, upgrades, bonus soldiers, the free chest and the group reward), steering that shoots enemies in time, breaks towers, feeds gates, avoids obstacles and steps out of boss blows, upgrades by the best value, optional boosts that switch off when the server refuses a run, places of the lobby and performance settings. Checked offline; the test build ran live for one full run of level 1: 65 percent, 5200 coins, 13 upgrades and the free chest, no errors. A won level, the boosts, the group reward and the release build itself were not seen in Roblox.
+
 Run the hub using the existing command:
 
 ```lua
