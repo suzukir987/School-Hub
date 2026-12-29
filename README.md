@@ -273,6 +273,8 @@ School Hub 5.3.21 adds Knife For Animals 0.1.0: Kaitun (hunting, training, the b
 
 School Hub 5.3.22 adds Phonk Chess 0.1.0: Kaitun (game after game, rolls and shards), auto play with its own chess engine in four strengths, human timing and clock care, arrows for the best move and threats, pieces in danger, an evaluation bar, automatic bot and rated games with limits, challenges, rolls, unlocking and equipping, skipped move films, a restart on the next server when the game moves the player, and its own tab icons. Checked offline; the test build ran live in rated games: a game won in 26 moves, 42 films skipped, no refused moves, no errors. The restart on the next server and the release build itself were not seen in Roblox.
 
+School Hub 5.3.23 adds RoChess 0.1.0: Kaitun (rated puzzles, sprints, the bot ladder and rewards in turns), bot games against all 20 bots, rated puzzles, Puzzle Sprint, hints on the board, daily tasks, codes, group reward, crates and equipping, searching for online games, optional auto play and hints against people (off by default, not part of Kaitun, not hidden from the game), and its own tab icons. Checked offline; the test build ran live for a short time: two rated puzzles solved, three moves, no refused moves, no errors. Bot games, sprints, games against people and the release build itself were not seen in Roblox.
+
 Run the hub using the existing command:
 
 ```lua
