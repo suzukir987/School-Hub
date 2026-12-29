@@ -271,6 +271,8 @@ School Hub 5.3.20 adds Throw Powers for Superheroes 0.1.0: Kaitun (training, thr
 
 School Hub 5.3.21 adds Knife For Animals 0.1.0: Kaitun (hunting, training, the best animals, upgrades and rewards), throws without the films of the game, a choice of animals by income, rarity, index or area, training with the x2 button, placing, selling and hatching, purchases with limits, free rewards and codes, travel, walking speed, performance settings and its own tab icons. Checked offline; the test build ran live for about a minute of Kaitun: 3 throws answered at once, 2 catches, 12 purchases, 37 levels, 4 rewards, no errors. Two small corrections after that run, selling, long sessions and the release build itself were not seen in Roblox.
 
+School Hub 5.3.22 adds Phonk Chess 0.1.0: Kaitun (game after game, rolls and shards), auto play with its own chess engine in four strengths, human timing and clock care, arrows for the best move and threats, pieces in danger, an evaluation bar, automatic bot and rated games with limits, challenges, rolls, unlocking and equipping, skipped move films, a restart on the next server when the game moves the player, and its own tab icons. Checked offline; the test build ran live in rated games: a game won in 26 moves, 42 films skipped, no refused moves, no errors. The restart on the next server and the release build itself were not seen in Roblox.
+
 Run the hub using the existing command:
 
 ```lua
