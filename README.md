@@ -275,6 +275,8 @@ School Hub 5.3.22 adds Phonk Chess 0.1.0: Kaitun (game after game, rolls and sha
 
 School Hub 5.3.23 adds RoChess 0.1.0: Kaitun (rated puzzles, sprints, the bot ladder and rewards in turns), bot games against all 20 bots, rated puzzles, Puzzle Sprint, hints on the board, daily tasks, codes, group reward, crates and equipping, searching for online games, optional auto play and hints against people (off by default, not part of Kaitun, not hidden from the game), and its own tab icons. Checked offline; the test build ran live for a short time: two rated puzzles solved, three moves, no refused moves, no errors. Bot games, sprints, games against people and the release build itself were not seen in Roblox.
 
+School Hub 5.3.24 adds Sneaky Thief 0.1.0 for the lobby and the game server: Kaitun (rewards, runs, houses, the van, sales, boxes, skills and the next house, never Robux), emptying houses by teleport with a glide fallback, loot order and filters, drawers and cabinets, mail, distance to residents and the police, the hideout (sales, boxes, skills, tools, customers), ESP for loot, residents, police, cameras and special places, player options, travel buttons, codes, daily and group reward, and its own tab icons. Checked offline; the test build emptied one whole house live: 36 pieces, five unloads into the van, 80 teleports, none put back, no errors, 21 pickups refused as through a wall and taken later (closed drawers are now opened first, checked offline only). Driving away, selling, skills, boxes, the police, an arrest and the release build itself were not seen in Roblox.
+
 Run the hub using the existing command:
 
 ```lua
