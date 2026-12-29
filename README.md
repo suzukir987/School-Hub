@@ -269,6 +269,8 @@ School Hub 5.3.19 adds Last Warzone 0.1.0: Kaitun (run after run with steering, 
 
 School Hub 5.3.20 adds Throw Powers for Superheroes 0.1.0: Kaitun (training, throws, the best heroes, fusion, upgrades, rewards and the event), throws tapped at full power, aim at a zone or at missing heroes, fusion of spare heroes by the game's own chances, purchases with limits, free rewards and codes, the Monarch event, travel, walking speed, performance settings and its own tab icons. Checked offline; the test build ran live for a short Kaitun session: 4 throws, 6 purchases, 7 rewards, no errors. Fusion, selling, eggs, event purchases and the release build itself were not seen in Roblox.
 
+School Hub 5.3.21 adds Knife For Animals 0.1.0: Kaitun (hunting, training, the best animals, upgrades and rewards), throws without the films of the game, a choice of animals by income, rarity, index or area, training with the x2 button, placing, selling and hatching, purchases with limits, free rewards and codes, travel, walking speed, performance settings and its own tab icons. Checked offline; the test build ran live for about a minute of Kaitun: 3 throws answered at once, 2 catches, 12 purchases, 37 levels, 4 rewards, no errors. Two small corrections after that run, selling, long sessions and the release build itself were not seen in Roblox.
+
 Run the hub using the existing command:
 
 ```lua
